@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trails in Algeria</title>
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+}
+
+/* Navbar */
+
+.navbar{
+    background:#2e7d32;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+}
+
+.nav-links li{
+    margin-left:20px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+}
+
+.nav-links a:hover{
+    color:gold;
+}
+
+.menu-btn{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+/* Hero */
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background:#4caf50;
+    color:white;
+}
+
+/* Search */
+
+.search-section{
+    text-align:center;
+    margin:30px;
+}
+
+#searchInput{
+    width:300px;
+    padding:10px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+/* Cards */
+
+.trails{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:20px;
+}
+
+.card{
+    width:300px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.easy,
+.medium,
+.hard{
+    color:white;
+    padding:5px;
+    border-radius:5px;
+    display:inline-block;
+    margin:10px 0;
+}
+
+.easy{
+    background:green;
+}
+
+.medium{
+    background:orange;
+}
+
+.hard{
+    background:red;
+}
+
+/* Sections */
+
+#about,
+#contact{
+    text-align:center;
+    padding:40px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .menu-btn{
+        display:block;
+    }
+
+    .nav-links{
+        display:none;
+        flex-direction:column;
+        position:absolute;
+        top:60px;
+        right:10px;
+        background:#2e7d32;
+        padding:15px;
+    }
+
+    .nav-links.show{
+        display:flex;
+    }
+
+    .nav-links li{
+        margin:10px 0;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2>Trails in Algeria</h2>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#trails">Trails</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="menu-btn" onclick="toggleMenu()">
+            ☰
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <h1>Explore Algeria's Best Trails</h1>
+        <p>Discover mountains, forests and desert adventures.</p>
+    </header>
+
+    <!-- Search -->
+    <section class="search-section">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search by region..."
+            onkeyup="searchTrails()">
+    </section>
+
+    <!-- Trails -->
+    <section id="trails" class="trails">
+
+        <div class="card">
+            <h3>Djurdjura National Park</h3>
+            <p><strong>Region:</strong> Kabylie</p>
+            <p><strong>Date:</strong> 27-06-2026</p>
+            <p class="medium">Difficulty: Medium</p>
+            <p>🌤 Weather: 22°C</p>
+        </div>
+
+        <div class="card">
+            <h3>Chréa National Park</h3>
+            <p><strong>Region:</strong> Blida</p>
+            <p><strong>Date:</strong> 27-06-2026</p>
+            <p class="easy">Difficulty: Easy</p>
+            <p>☀ Weather: 25°C</p>
+        </div>
+
+        <div class="card">
+            <h3>Tassili n'Ajjer</h3>
+            <p><strong>Region:</strong> Illizi</p>
+            <p><strong>Date:</strong> 25-12-2026</p>
+            <p class="hard">Difficulty: Hard</p>
+            <p>🌞 Weather: 35°C</p>
+        </div>
+
+    </section>
+
+    <section id="about">
+        <h2>About</h2>
+        <p>Trails in Algeria helps hikers discover beautiful places across Algeria.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: info@trailsalgeria.com</p>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
