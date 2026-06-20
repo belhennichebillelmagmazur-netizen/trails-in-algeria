@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trails In Algeria</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>Trails Algeria</h2>
+
+        <div class="nav-actions">
+            <button id="themeBtn">🌙 Toggle Theme</button>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <h1>Discover Algeria's Trails</h1>
+        <p>Adventure, Nature, Mountains & Desert Experiences</p>
+        <a href="#trails" class="btn">Explore Trails</a>
+    </div>
+</header>
+
+<section id="trails" class="trails">
+
+    <h2>Available Trails</h2>
+
+    <div class="trail-grid">
+
+        <div class="trail-grid">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b" alt="">
+
+        <div class="card-content">
+            <h3>Chréa National Park</h3>
+
+            <p><strong>📍 Wilaya:</strong> Blida</p>
+            <p><strong>📅 Date:</strong> 15 June 2026</p>
+            <p><strong>🥾 Distance:</strong> 17 KM</p>
+            <p><strong>⭐ Level:</strong> Moderate</p>
+
+            <p>
+                Beautiful cedar forests, fresh mountain air,
+                and panoramic views overlooking northern Algeria.
+            </p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="">
+
+        <div class="card-content">
+            <h3>Djurdjura Mountains</h3>
+
+            <p><strong>📍 Wilaya:</strong> Tizi Ouzou</p>
+            <p><strong>📅 Date:</strong> 22 March  2026</p>
+            <p><strong>🥾 Distance:</strong> 25 KM</p>
+            <p><strong>⭐ Level:</strong> Hard</p>
+
+            <p>
+                Alpine landscapes, rugged peaks,
+                and challenging routes for experienced hikers.
+            </p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="">
+
+        <div class="card-content">
+            <h3>Tassili n'Ajjer</h3>
+
+            <p><strong>📍 Wilaya:</strong> Djanet</p>
+            <p><strong>📅 Date:</strong> 26 December 2026</p>
+            <p><strong>🥾 Distance:</strong> 20 KM</p>
+            <p><strong>⭐ Level:</strong> Expert</p>
+
+            <p>
+                Ancient sandstone formations,
+                prehistoric rock art, and Sahara desert scenery.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+</section>
+
+<section class="motivation">
+
+    <div class="motivation-card">
+        <h2>Motivation Widget</h2>
+
+        <p id="advice">
+            Loading motivation...
+        </p>
+
+        <button id="newTip">
+            Get New Tip
+        </button>
+    </div>
+
+</section>
+
+
+<section class="registration">
+
+    <h2>Trail Registration</h2>
+
+    <form id="trailForm">
+
+        <input
+            type="text"
+            id="fullName"
+            placeholder="Full Name"
+        >
+
+        <input
+            type="number"
+            id="age"
+            placeholder="Age"
+        >
+
+        <input
+            type="tel"
+            id="phone"
+            placeholder="Phone Number"
+        >
+
+        <select id="gender">
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <select id="bloodGroup">
+            <option value="">Blood Group</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+            <option>O+</option>
+            <option>O-</option>
+        </select>
+
+
+        <select id="trailSelect">
+            <option value="">Select Trail</option>
+            <option>Chréa National Park</option>
+            <option>Djurdjura Mountains</option>
+            <option>Tassili n'Ajjer</option>
+        </select>
+
+        <button type="submit">
+            Register for Trail
+        </button>
+
+    </form>
+
+    <div id="registrationMessage"></div>
+
+</section>
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href="#">Home</a>
+            <a href="#">Trails</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div>
+            <h3>Social Media</h3>
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+        </div>
+
+    </div>
+
+    <p>© 2026 Algeria trails</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
